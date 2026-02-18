@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <input type="checkbox" id="menu-checkbox">
+            <label for="menu-checkbox" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                             <li class="nav-item">
+                    <a href="Index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Index
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Solution.html" class="nav-link">
+                        <i class="fas fa-info-circle"></i> Solution
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="About.html" class="nav-link">
+                        <i class="fas fa-envelope"></i> About
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="content">
+      <div class="consequence">
+      <div class="consequence">
+        <span class="consequence-title">The Critical Risk Of Outdated Manuals</span>
+      <p class="intro"></p>Outdated manuals are more than a minor inconvenience they represent a fundamental breach in organizational reliability. When documentation fails to keep pace with operational reality, it creates a cascade of risk that affects every level of the business. Our team has identified three primary consequences:</p>
+    </div>
+ 
+</body>
+</html>
